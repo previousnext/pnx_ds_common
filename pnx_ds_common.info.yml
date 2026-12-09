@@ -2,7 +2,7 @@ name: Common DS
 type: module
 description: PreviousNext Common Objects.
 core_version_requirement: ^11.1
-php: 8.2
+php: 8.3
 dependencies:
   - components:components # @todo: rework to remove dep.
   - pinto:pinto

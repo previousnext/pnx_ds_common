@@ -11,7 +11,7 @@ use PreviousNext\Ds\Common\Utility;
 
 final class PnxCommonHooks {
 
-  public const RENDER_ARRAY_KEY_TO_TWIG_TYPE = '__twigTypeVar';
+  public const string RENDER_ARRAY_KEY_TO_TWIG_TYPE = '__twigTypeVar';
 
   /**
    * Implements hook_system_info_alter().
